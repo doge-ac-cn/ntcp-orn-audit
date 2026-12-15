@@ -1,0 +1,420 @@
+{
+ "meta": {
+  "timestamp": "2026-12-15T07:24:46",
+  "data_file": "data/orn_cohort/TTE_ORN_data_Figshare.csv"
+ },
+ "n_patients": 1129,
+ "age_years": {
+  "q1": 54.0,
+  "median": 60.0,
+  "q3": 67.0,
+  "n_observed": 1129,
+  "n_missing": 0
+ },
+ "gender": {
+  "Male": {
+   "n": 938,
+   "pct": 83.1
+  },
+  "Female": {
+   "n": 191,
+   "pct": 16.9
+  }
+ },
+ "smoking_status": {
+  "Former": {
+   "n": 538,
+   "pct": 47.7
+  },
+  "Never": {
+   "n": 432,
+   "pct": 38.3
+  },
+  "Current": {
+   "n": 159,
+   "pct": 14.1
+  }
+ },
+ "smoking_pack_years": {
+  "q1": 0.0,
+  "median": 7.0,
+  "q3": 32.0,
+  "n_observed": 1129,
+  "n_missing": 0
+ },
+ "hpv_p16": {
+  "Unknown": {
+   "n": 916,
+   "pct": 81.1
+  },
+  "Yes": {
+   "n": 194,
+   "pct": 17.2
+  },
+  "No": {
+   "n": 19,
+   "pct": 1.7
+  }
+ },
+ "t_stage_raw_labels": {
+  "T2": {
+   "n": 377,
+   "pct": 33.4
+  },
+  "T1": {
+   "n": 241,
+   "pct": 21.3
+  },
+  "T3": {
+   "n": 239,
+   "pct": 21.2
+  },
+  "T4": {
+   "n": 219,
+   "pct": 19.4
+  },
+  "T0": {
+   "n": 35,
+   "pct": 3.1
+  },
+  "T4A": {
+   "n": 11,
+   "pct": 1.0
+  },
+  "TX": {
+   "n": 6,
+   "pct": 0.5
+  },
+  "0": {
+   "n": 1,
+   "pct": 0.1
+  }
+ },
+ "n_stage_raw_labels": {
+  "N2": {
+   "n": 274,
+   "pct": 24.3
+  },
+  "N1": {
+   "n": 240,
+   "pct": 21.3
+  },
+  "N2B": {
+   "n": 221,
+   "pct": 19.6
+  },
+  "N0": {
+   "n": 220,
+   "pct": 19.5
+  },
+  "N2C": {
+   "n": 120,
+   "pct": 10.6
+  },
+  "N2A": {
+   "n": 25,
+   "pct": 2.2
+  },
+  "N3": {
+   "n": 25,
+   "pct": 2.2
+  },
+  "NX": {
+   "n": 3,
+   "pct": 0.3
+  },
+  "0": {
+   "n": 1,
+   "pct": 0.1
+  }
+ },
+ "t_stage_grouped": {
+  "0": {
+   "n": 35,
+   "pct": 3.1,
+   "raw_labels": {
+    "T0": 35
+   },
+   "model_treats_as_missing": true
+  },
+  "1": {
+   "n": 241,
+   "pct": 21.3,
+   "raw_labels": {
+    "T1": 241
+   }
+  },
+  "2": {
+   "n": 377,
+   "pct": 33.4,
+   "raw_labels": {
+    "T2": 377
+   }
+  },
+  "3": {
+   "n": 239,
+   "pct": 21.2,
+   "raw_labels": {
+    "T3": 239
+   }
+  },
+  "4": {
+   "n": 230,
+   "pct": 20.4,
+   "raw_labels": {
+    "T4": 219,
+    "T4A": 11
+   }
+  },
+  "not_recorded": {
+   "n": 7,
+   "pct": 0.6,
+   "raw_labels": {
+    "TX": 6,
+    "0": 1
+   }
+  }
+ },
+ "n_stage_grouped": {
+  "0": {
+   "n": 220,
+   "pct": 19.5,
+   "raw_labels": {
+    "N0": 220
+   }
+  },
+  "1": {
+   "n": 240,
+   "pct": 21.3,
+   "raw_labels": {
+    "N1": 240
+   }
+  },
+  "2": {
+   "n": 640,
+   "pct": 56.7,
+   "raw_labels": {
+    "N2": 274,
+    "N2B": 221,
+    "N2C": 120,
+    "N2A": 25
+   }
+  },
+  "3": {
+   "n": 25,
+   "pct": 2.2,
+   "raw_labels": {
+    "N3": 25
+   }
+  },
+  "not_recorded": {
+   "n": 4,
+   "pct": 0.4,
+   "raw_labels": {
+    "NX": 3,
+    "0": 1
+   }
+  }
+ },
+ "tumor_site_group": {
+  "Oropharynx": {
+   "n": 740,
+   "pct": 65.5
+  },
+  "Oral Cavity": {
+   "n": 196,
+   "pct": 17.4
+  },
+  "Larynx/Hypopharynx": {
+   "n": 163,
+   "pct": 14.4
+  },
+  "Nasopharynx, Nasal Cavity, Paranasal Sinuses": {
+   "n": 23,
+   "pct": 2.0
+  },
+  "Other": {
+   "n": 6,
+   "pct": 0.5
+  },
+  "Major Salivary Glands": {
+   "n": 1,
+   "pct": 0.1
+  }
+ },
+ "rt_type": {
+  "Definitive": {
+   "n": 932,
+   "pct": 82.6
+  },
+  "postop_RT": {
+   "n": 197,
+   "pct": 17.4
+  }
+ },
+ "chemotherapy": {
+  "Concurrent Chemotherapy": {
+   "n": 562,
+   "pct": 49.8
+  },
+  "Induction and Concurrent": {
+   "n": 261,
+   "pct": 23.1
+  },
+  "No Chemotherapy": {
+   "n": 213,
+   "pct": 18.9
+  },
+  "Induction Chemotherapy": {
+   "n": 93,
+   "pct": 8.2
+  }
+ },
+ "pre_rt_dental_extraction": {
+  "any": 307,
+  "any_pct": 27.2,
+  "count": {
+   "q1": 0.0,
+   "median": 0.0,
+   "q3": 1.0,
+   "n_observed": 1129,
+   "n_missing": 0
+  }
+ },
+ "mandible_volume_cc": {
+  "q1": 73.69,
+  "median": 84.69,
+  "q3": 96.28,
+  "n_observed": 1129,
+  "n_missing": 0
+ },
+ "orn": {
+  "events": 198,
+  "pct": 17.5,
+  "time_to_orn_months": {
+   "q1": 9.98,
+   "median": 20.53,
+   "q3": 45.03,
+   "n_observed": 198,
+   "n_missing": 0
+  },
+  "grade_tsai": {
+   "1": 36,
+   "2": 39,
+   "3": 54,
+   "4": 69
+  },
+  "grade_missing_among_events": 0
+ },
+ "death": {
+  "n": 362,
+  "death_before_orn_or_censor": 295
+ },
+ "cr_type_counts": {
+  "censor": 636,
+  "orn": 198,
+  "death": 295
+ },
+ "follow_up_os_months": {
+  "q1": 49.0,
+  "median": 78.0,
+  "q3": 111.0,
+  "n_observed": 1129,
+  "n_missing": 0
+ },
+ "follow_up_reverse_km": {
+  "median_follow_up_months": 94.0,
+  "follow_up_at_24_60_months": [
+   0.955,
+   0.784
+  ],
+  "method": "reverse Kaplan-Meier on T* (censoring = event; ORN and death = competing)",
+  "median_follow_up_months_orn_assessment_scale": 73.6,
+  "method_orn_assessment_scale": "reverse Kaplan-Meier on the raw 'Time to event' column (all patients without ORN leave at their recorded time; same formula as the W1 acceptance report)"
+ },
+ "time_to_event_column_months": {
+  "q1": 42.1,
+  "median": 71.7,
+  "q3": 104.8,
+  "n_observed": 931,
+  "n_missing": 0
+ },
+ "incidence": {
+  "12": {
+   "cif_aalen_johansen": 0.055109,
+   "one_minus_km": 0.055116,
+   "overestimate_if_death_ignored": 8e-06,
+   "n_orn_by_h": 62,
+   "n_death_by_h": 4,
+   "n_censored_before_h": 7,
+   "n_at_risk_h": 1051
+  },
+  "24": {
+   "cif_aalen_johansen": 0.10149,
+   "one_minus_km": 0.10321,
+   "overestimate_if_death_ignored": 0.00172,
+   "n_orn_by_h": 113,
+   "n_death_by_h": 71,
+   "n_censored_before_h": 45,
+   "n_at_risk_h": 899
+  },
+  "36": {
+   "cif_aalen_johansen": 0.121284,
+   "one_minus_km": 0.124898,
+   "overestimate_if_death_ignored": 0.003614,
+   "n_orn_by_h": 134,
+   "n_death_by_h": 104,
+   "n_censored_before_h": 74,
+   "n_at_risk_h": 817
+  },
+  "60": {
+   "cif_aalen_johansen": 0.155627,
+   "one_minus_km": 0.164248,
+   "overestimate_if_death_ignored": 0.008622,
+   "n_orn_by_h": 168,
+   "n_death_by_h": 145,
+   "n_censored_before_h": 185,
+   "n_at_risk_h": 626
+  }
+ },
+ "incidence_raw_time_scale_sensitivity": {
+  "12": {
+   "cif_aalen_johansen": 0.055093,
+   "one_minus_km": 0.055437,
+   "overestimate_if_death_ignored": 0.000345
+  },
+  "24": {
+   "cif_aalen_johansen": 0.10144,
+   "one_minus_km": 0.104468,
+   "overestimate_if_death_ignored": 0.003028
+  },
+  "36": {
+   "cif_aalen_johansen": 0.121245,
+   "one_minus_km": 0.126756,
+   "overestimate_if_death_ignored": 0.005511
+  },
+  "60": {
+   "cif_aalen_johansen": 0.155601,
+   "one_minus_km": 0.167124,
+   "overestimate_if_death_ignored": 0.011524
+  }
+ },
+ "time_scale": {
+  "definition": "T* = time to ORN for patients with ORN; time of death for patients who died without ORN; otherwise last follow-up (src/endpoints.py reconstruct_row)",
+  "rule_counts": {
+   "rule1_truncate_to_TOS": 599,
+   "none": 460,
+   "rule2_tie_delta0_censor": 41,
+   "rule2_tie_delta0_death": 24,
+   "rev01_alive_drift_ORN_at_TORN": 5
+  },
+  "follow_up_range_months": [
+   1.0,
+   211.2
+  ]
+ },
+ "feature_matrix": {
+  "n_features": 63,
+  "events_per_variable": 3.14
+ }
+}

@@ -1,0 +1,1096 @@
+{
+ "S1_missing": [
+  {
+   "covariate": "HPV/P16 +Ve",
+   "n_missing": 916,
+   "pct_missing": 81.1
+  },
+  {
+   "covariate": "Age",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "Gender",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "Smoking status",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "Smoking Pack-Years",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "Tumor site group",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "T Stage",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "N Stage",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "Chemotherapy",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "Postop RT vs. Definitive RT",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "Pre-RT dental extractions",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "Mandible volume (cc)",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "V5Gy",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "D99.5%",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "V10Gy",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "V15Gy",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "V20Gy",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "V25Gy",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "V30Gy",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "V35Gy",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "V40Gy",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "V45Gy",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "V50Gy",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "V55Gy",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "V60Gy",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "V65Gy",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "V70Gy",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "V75Gy",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "V80Gy",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "D0.5%",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "D1%",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "D2%",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "D3%",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "D5%",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "D10%",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "D15%",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "D20%",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "D25%",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "D30%",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "D35%",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "D40%",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "D45%",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "D50%",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "D55%",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "D60%",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "D65%",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "D70%",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "D75%",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "D80%",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "D85%",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "D90%",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "D95%",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "D97%",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "D98%",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  },
+  {
+   "covariate": "D99%",
+   "n_missing": 0,
+   "pct_missing": 0.0
+  }
+ ],
+ "S2_net_benefit": [
+  {
+   "model": "Reference model",
+   "horizon": "24",
+   "nb10": 0.044,
+   "nb20": 0.008,
+   "nb30": 0.004
+  },
+  {
+   "model": "Reference model",
+   "horizon": "60",
+   "nb10": 0.105,
+   "nb20": 0.057,
+   "nb30": 0.019
+  },
+  {
+   "model": "Fixed-penalty control",
+   "horizon": "24",
+   "nb10": 0.04,
+   "nb20": 0.009,
+   "nb30": 0.001
+  },
+  {
+   "model": "Fixed-penalty control",
+   "horizon": "60",
+   "nb10": 0.102,
+   "nb20": 0.05,
+   "nb30": 0.021
+  },
+  {
+   "model": "Selection within training sets",
+   "horizon": "24",
+   "nb10": 0.046,
+   "nb20": 0.011,
+   "nb30": 0.003
+  },
+  {
+   "model": "Selection within training sets",
+   "horizon": "60",
+   "nb10": 0.105,
+   "nb20": 0.061,
+   "nb30": 0.024
+  },
+  {
+   "model": "Selection leakage",
+   "horizon": "24",
+   "nb10": 0.047,
+   "nb20": 0.013,
+   "nb30": 0.006
+  },
+  {
+   "model": "Selection leakage",
+   "horizon": "60",
+   "nb10": 0.108,
+   "nb20": 0.066,
+   "nb30": 0.03
+  },
+  {
+   "model": "Preprocessing leakage",
+   "horizon": "24",
+   "nb10": 0.045,
+   "nb20": 0.008,
+   "nb30": 0.004
+  },
+  {
+   "model": "Preprocessing leakage",
+   "horizon": "60",
+   "nb10": 0.104,
+   "nb20": 0.057,
+   "nb30": 0.019
+  },
+  {
+   "model": "Fixed-penalty control + subgroup terms",
+   "horizon": "24",
+   "nb10": 0.04,
+   "nb20": 0.007,
+   "nb30": -0.0
+  },
+  {
+   "model": "Fixed-penalty control + subgroup terms",
+   "horizon": "60",
+   "nb10": 0.102,
+   "nb20": 0.05,
+   "nb30": 0.019
+  },
+  {
+   "model": "Composite pipeline",
+   "horizon": "24",
+   "nb10": 0.047,
+   "nb20": 0.013,
+   "nb30": 0.006
+  },
+  {
+   "model": "Composite pipeline",
+   "horizon": "60",
+   "nb10": 0.108,
+   "nb20": 0.066,
+   "nb30": 0.03
+  },
+  {
+   "model": "Fixed window, complete case",
+   "horizon": "24",
+   "nb10": 0.042,
+   "nb20": 0.013,
+   "nb30": -0.0
+  },
+  {
+   "model": "Fixed window, complete case",
+   "horizon": "60",
+   "nb10": 0.137,
+   "nb20": 0.08,
+   "nb30": 0.042
+  },
+  {
+   "model": "Fixed window, censored as event-free",
+   "horizon": "24",
+   "nb10": 0.032,
+   "nb20": 0.002,
+   "nb30": -0.003
+  },
+  {
+   "model": "Fixed window, censored as event-free",
+   "horizon": "60",
+   "nb10": 0.073,
+   "nb20": 0.027,
+   "nb30": 0.007
+  },
+  {
+   "model": "Endpoint threshold ≥ 2",
+   "horizon": "24",
+   "nb10": 0.034,
+   "nb20": 0.002,
+   "nb30": -0.006
+  },
+  {
+   "model": "Endpoint threshold ≥ 2",
+   "horizon": "60",
+   "nb10": 0.11,
+   "nb20": 0.06,
+   "nb30": 0.026
+  },
+  {
+   "model": "Endpoint threshold ≥ 3",
+   "horizon": "24",
+   "nb10": 0.013,
+   "nb20": -0.006,
+   "nb30": -0.007
+  },
+  {
+   "model": "Endpoint threshold ≥ 3",
+   "horizon": "60",
+   "nb10": 0.071,
+   "nb20": 0.035,
+   "nb30": 0.012
+  },
+  {
+   "model": "Stepwise selection",
+   "horizon": "24",
+   "nb10": null,
+   "nb20": null,
+   "nb30": null
+  },
+  {
+   "model": "Stepwise selection",
+   "horizon": "60",
+   "nb10": null,
+   "nb20": null,
+   "nb30": null
+  }
+ ],
+ "S3_band_t3": [
+  {
+   "model": "Reference model",
+   "horizon": 24,
+   "lo_lenient": 0.885,
+   "hi_lenient": 1.473,
+   "in_06_15": true,
+   "in_07_13": false
+  },
+  {
+   "model": "Reference model",
+   "horizon": 60,
+   "lo_lenient": 0.915,
+   "hi_lenient": 1.449,
+   "in_06_15": true,
+   "in_07_13": false
+  },
+  {
+   "model": "Fixed-penalty control",
+   "horizon": 24,
+   "lo_lenient": 0.525,
+   "hi_lenient": 0.945,
+   "in_06_15": false,
+   "in_07_13": false
+  },
+  {
+   "model": "Fixed-penalty control",
+   "horizon": 60,
+   "lo_lenient": 0.553,
+   "hi_lenient": 0.925,
+   "in_06_15": false,
+   "in_07_13": false
+  },
+  {
+   "model": "Selection within training sets",
+   "horizon": 24,
+   "lo_lenient": 0.703,
+   "hi_lenient": 1.225,
+   "in_06_15": true,
+   "in_07_13": true
+  },
+  {
+   "model": "Selection within training sets",
+   "horizon": 60,
+   "lo_lenient": 0.713,
+   "hi_lenient": 1.169,
+   "in_06_15": true,
+   "in_07_13": true
+  },
+  {
+   "model": "Selection leakage",
+   "horizon": 24,
+   "lo_lenient": 0.773,
+   "hi_lenient": 1.288,
+   "in_06_15": true,
+   "in_07_13": true
+  },
+  {
+   "model": "Selection leakage",
+   "horizon": 60,
+   "lo_lenient": 0.764,
+   "hi_lenient": 1.234,
+   "in_06_15": true,
+   "in_07_13": true
+  },
+  {
+   "model": "Preprocessing leakage",
+   "horizon": 24,
+   "lo_lenient": 0.895,
+   "hi_lenient": 1.504,
+   "in_06_15": false,
+   "in_07_13": false
+  },
+  {
+   "model": "Preprocessing leakage",
+   "horizon": 60,
+   "lo_lenient": 0.92,
+   "hi_lenient": 1.469,
+   "in_06_15": true,
+   "in_07_13": false
+  },
+  {
+   "model": "Fixed-penalty control + subgroup terms",
+   "horizon": 24,
+   "lo_lenient": 0.509,
+   "hi_lenient": 0.918,
+   "in_06_15": false,
+   "in_07_13": false
+  },
+  {
+   "model": "Fixed-penalty control + subgroup terms",
+   "horizon": 60,
+   "lo_lenient": 0.517,
+   "hi_lenient": 0.887,
+   "in_06_15": false,
+   "in_07_13": false
+  },
+  {
+   "model": "Composite pipeline",
+   "horizon": 24,
+   "lo_lenient": 0.774,
+   "hi_lenient": 1.29,
+   "in_06_15": true,
+   "in_07_13": true
+  },
+  {
+   "model": "Composite pipeline",
+   "horizon": 60,
+   "lo_lenient": 0.765,
+   "hi_lenient": 1.235,
+   "in_06_15": true,
+   "in_07_13": true
+  },
+  {
+   "model": "Fixed window, complete case",
+   "horizon": 24,
+   "lo_lenient": 0.363,
+   "hi_lenient": 0.764,
+   "in_06_15": false,
+   "in_07_13": false
+  },
+  {
+   "model": "Fixed window, complete case",
+   "horizon": 60,
+   "lo_lenient": 0.483,
+   "hi_lenient": 0.815,
+   "in_06_15": false,
+   "in_07_13": false
+  },
+  {
+   "model": "Fixed window, censored as event-free",
+   "horizon": 24,
+   "lo_lenient": 0.343,
+   "hi_lenient": 0.754,
+   "in_06_15": false,
+   "in_07_13": false
+  },
+  {
+   "model": "Fixed window, censored as event-free",
+   "horizon": 60,
+   "lo_lenient": 0.475,
+   "hi_lenient": 0.807,
+   "in_06_15": false,
+   "in_07_13": false
+  },
+  {
+   "model": "Endpoint threshold ≥ 2",
+   "horizon": 24,
+   "lo_lenient": 0.441,
+   "hi_lenient": 0.782,
+   "in_06_15": false,
+   "in_07_13": false
+  },
+  {
+   "model": "Endpoint threshold ≥ 2",
+   "horizon": 60,
+   "lo_lenient": 0.476,
+   "hi_lenient": 0.816,
+   "in_06_15": false,
+   "in_07_13": false
+  },
+  {
+   "model": "Endpoint threshold ≥ 3",
+   "horizon": 24,
+   "lo_lenient": 0.387,
+   "hi_lenient": 0.748,
+   "in_06_15": false,
+   "in_07_13": false
+  },
+  {
+   "model": "Endpoint threshold ≥ 3",
+   "horizon": 60,
+   "lo_lenient": 0.432,
+   "hi_lenient": 0.814,
+   "in_06_15": false,
+   "in_07_13": false
+  }
+ ],
+ "S3_band_t4": [
+  {
+   "base": "Fixed-penalty control",
+   "repair": "Unrepaired",
+   "horizon": 24,
+   "unit": "draws (168 events)",
+   "n": 200,
+   "share_lenient": 0.0,
+   "share_strict": 0.0
+  },
+  {
+   "base": "Fixed-penalty control",
+   "repair": "Unrepaired",
+   "horizon": 24,
+   "unit": "splits (about 50 events)",
+   "n": 300,
+   "share_lenient": 0.027,
+   "share_strict": 0.0
+  },
+  {
+   "base": "Fixed-penalty control",
+   "repair": "Unrepaired",
+   "horizon": 24,
+   "unit": "30% subsets (about 50 events)",
+   "n": 2000,
+   "share_lenient": 0.017,
+   "share_strict": 0.0
+  },
+  {
+   "base": "Fixed-penalty control",
+   "repair": "Unrepaired",
+   "horizon": 60,
+   "unit": "draws (168 events)",
+   "n": 200,
+   "share_lenient": 0.0,
+   "share_strict": 0.0
+  },
+  {
+   "base": "Fixed-penalty control",
+   "repair": "Unrepaired",
+   "horizon": 60,
+   "unit": "splits (about 50 events)",
+   "n": 300,
+   "share_lenient": 0.04,
+   "share_strict": 0.0
+  },
+  {
+   "base": "Fixed-penalty control",
+   "repair": "Unrepaired",
+   "horizon": 60,
+   "unit": "30% subsets (about 50 events)",
+   "n": 2000,
+   "share_lenient": 0.019,
+   "share_strict": 0.0
+  },
+  {
+   "base": "Fixed-penalty control",
+   "repair": "Affine recalibration",
+   "horizon": 24,
+   "unit": "draws (168 events)",
+   "n": 200,
+   "share_lenient": 0.375,
+   "share_strict": 0.0
+  },
+  {
+   "base": "Fixed-penalty control",
+   "repair": "Affine recalibration",
+   "horizon": 24,
+   "unit": "splits (about 50 events)",
+   "n": 300,
+   "share_lenient": 0.0,
+   "share_strict": 0.0
+  },
+  {
+   "base": "Fixed-penalty control",
+   "repair": "Affine recalibration",
+   "horizon": 24,
+   "unit": "30% subsets (about 50 events)",
+   "n": 2000,
+   "share_lenient": 0.0,
+   "share_strict": 0.0
+  },
+  {
+   "base": "Fixed-penalty control",
+   "repair": "Affine recalibration",
+   "horizon": 60,
+   "unit": "draws (168 events)",
+   "n": 200,
+   "share_lenient": 0.56,
+   "share_strict": 0.0
+  },
+  {
+   "base": "Fixed-penalty control",
+   "repair": "Affine recalibration",
+   "horizon": 60,
+   "unit": "splits (about 50 events)",
+   "n": 300,
+   "share_lenient": 0.0,
+   "share_strict": 0.0
+  },
+  {
+   "base": "Fixed-penalty control",
+   "repair": "Affine recalibration",
+   "horizon": 60,
+   "unit": "30% subsets (about 50 events)",
+   "n": 2000,
+   "share_lenient": 0.0,
+   "share_strict": 0.0
+  },
+  {
+   "base": "Fixed-penalty control",
+   "repair": "Spline recalibration",
+   "horizon": 24,
+   "unit": "draws (168 events)",
+   "n": 200,
+   "share_lenient": 0.34,
+   "share_strict": 0.04
+  },
+  {
+   "base": "Fixed-penalty control",
+   "repair": "Spline recalibration",
+   "horizon": 24,
+   "unit": "splits (about 50 events)",
+   "n": 300,
+   "share_lenient": 0.0,
+   "share_strict": 0.0
+  },
+  {
+   "base": "Fixed-penalty control",
+   "repair": "Spline recalibration",
+   "horizon": 24,
+   "unit": "30% subsets (about 50 events)",
+   "n": 2000,
+   "share_lenient": 0.0,
+   "share_strict": 0.0
+  },
+  {
+   "base": "Fixed-penalty control",
+   "repair": "Spline recalibration",
+   "horizon": 60,
+   "unit": "draws (168 events)",
+   "n": 200,
+   "share_lenient": 0.575,
+   "share_strict": 0.18
+  },
+  {
+   "base": "Fixed-penalty control",
+   "repair": "Spline recalibration",
+   "horizon": 60,
+   "unit": "splits (about 50 events)",
+   "n": 300,
+   "share_lenient": 0.03,
+   "share_strict": 0.0
+  },
+  {
+   "base": "Fixed-penalty control",
+   "repair": "Spline recalibration",
+   "horizon": 60,
+   "unit": "30% subsets (about 50 events)",
+   "n": 2000,
+   "share_lenient": 0.004,
+   "share_strict": 0.0
+  },
+  {
+   "base": "Reference model",
+   "repair": "Unrepaired",
+   "horizon": 24,
+   "unit": "draws (168 events)",
+   "n": 200,
+   "share_lenient": 0.685,
+   "share_strict": 0.0
+  },
+  {
+   "base": "Reference model",
+   "repair": "Unrepaired",
+   "horizon": 24,
+   "unit": "splits (about 50 events)",
+   "n": 300,
+   "share_lenient": 0.007,
+   "share_strict": 0.0
+  },
+  {
+   "base": "Reference model",
+   "repair": "Unrepaired",
+   "horizon": 24,
+   "unit": "30% subsets (about 50 events)",
+   "n": 2000,
+   "share_lenient": 0.001,
+   "share_strict": 0.0
+  },
+  {
+   "base": "Reference model",
+   "repair": "Unrepaired",
+   "horizon": 60,
+   "unit": "draws (168 events)",
+   "n": 200,
+   "share_lenient": 0.8,
+   "share_strict": 0.0
+  },
+  {
+   "base": "Reference model",
+   "repair": "Unrepaired",
+   "horizon": 60,
+   "unit": "splits (about 50 events)",
+   "n": 300,
+   "share_lenient": 0.02,
+   "share_strict": 0.0
+  },
+  {
+   "base": "Reference model",
+   "repair": "Unrepaired",
+   "horizon": 60,
+   "unit": "30% subsets (about 50 events)",
+   "n": 2000,
+   "share_lenient": 0.004,
+   "share_strict": 0.0
+  },
+  {
+   "base": "Reference model",
+   "repair": "Affine recalibration",
+   "horizon": 24,
+   "unit": "draws (168 events)",
+   "n": 200,
+   "share_lenient": 0.93,
+   "share_strict": 0.35
+  },
+  {
+   "base": "Reference model",
+   "repair": "Affine recalibration",
+   "horizon": 24,
+   "unit": "splits (about 50 events)",
+   "n": 300,
+   "share_lenient": 0.01,
+   "share_strict": 0.0
+  },
+  {
+   "base": "Reference model",
+   "repair": "Affine recalibration",
+   "horizon": 24,
+   "unit": "30% subsets (about 50 events)",
+   "n": 2000,
+   "share_lenient": 0.004,
+   "share_strict": 0.0
+  },
+  {
+   "base": "Reference model",
+   "repair": "Affine recalibration",
+   "horizon": 60,
+   "unit": "draws (168 events)",
+   "n": 200,
+   "share_lenient": 0.925,
+   "share_strict": 0.525
+  },
+  {
+   "base": "Reference model",
+   "repair": "Affine recalibration",
+   "horizon": 60,
+   "unit": "splits (about 50 events)",
+   "n": 300,
+   "share_lenient": 0.037,
+   "share_strict": 0.0
+  },
+  {
+   "base": "Reference model",
+   "repair": "Affine recalibration",
+   "horizon": 60,
+   "unit": "30% subsets (about 50 events)",
+   "n": 2000,
+   "share_lenient": 0.013,
+   "share_strict": 0.0
+  },
+  {
+   "base": "Reference model",
+   "repair": "Spline recalibration",
+   "horizon": 24,
+   "unit": "draws (168 events)",
+   "n": 200,
+   "share_lenient": 0.155,
+   "share_strict": 0.06
+  },
+  {
+   "base": "Reference model",
+   "repair": "Spline recalibration",
+   "horizon": 24,
+   "unit": "splits (about 50 events)",
+   "n": 300,
+   "share_lenient": 0.013,
+   "share_strict": 0.0
+  },
+  {
+   "base": "Reference model",
+   "repair": "Spline recalibration",
+   "horizon": 24,
+   "unit": "30% subsets (about 50 events)",
+   "n": 2000,
+   "share_lenient": 0.009,
+   "share_strict": 0.0
+  },
+  {
+   "base": "Reference model",
+   "repair": "Spline recalibration",
+   "horizon": 60,
+   "unit": "draws (168 events)",
+   "n": 200,
+   "share_lenient": 0.58,
+   "share_strict": 0.2
+  },
+  {
+   "base": "Reference model",
+   "repair": "Spline recalibration",
+   "horizon": 60,
+   "unit": "splits (about 50 events)",
+   "n": 300,
+   "share_lenient": 0.037,
+   "share_strict": 0.0
+  },
+  {
+   "base": "Reference model",
+   "repair": "Spline recalibration",
+   "horizon": 60,
+   "unit": "30% subsets (about 50 events)",
+   "n": 2000,
+   "share_lenient": 0.103,
+   "share_strict": 0.0
+  }
+ ],
+ "S4_migration": [
+  {
+   "endpoint": "OS",
+   "n": 200,
+   "ref_c_mean": 0.745,
+   "ref_c_ci": [
+    0.689,
+    0.796
+   ],
+   "selection_leakage_delta": 0.0039,
+   "selection_leakage_ci": [
+    -0.0025,
+    0.0128
+   ],
+   "preprocessing_leakage_delta": 0.0025,
+   "preprocessing_leakage_ci": [
+    -0.0006,
+    0.0018
+   ]
+  },
+  {
+   "endpoint": "LC",
+   "n": 195,
+   "ref_c_mean": 0.645,
+   "ref_c_ci": [
+    0.382,
+    0.759
+   ],
+   "selection_leakage_delta": 0.0117,
+   "selection_leakage_ci": [
+    -0.1061,
+    0.1736
+   ],
+   "preprocessing_leakage_delta": -0.0023,
+   "preprocessing_leakage_ci": [
+    -0.058,
+    0.0415
+   ]
+  },
+  {
+   "endpoint": "RC",
+   "n": 192,
+   "ref_c_mean": 0.656,
+   "ref_c_ci": [
+    0.417,
+    0.783
+   ],
+   "selection_leakage_delta": 0.0042,
+   "selection_leakage_ci": [
+    -0.0671,
+    0.1479
+   ],
+   "preprocessing_leakage_delta": 0.0072,
+   "preprocessing_leakage_ci": [
+    -0.0269,
+    0.1551
+   ]
+  },
+  {
+   "endpoint": "DC",
+   "n": 199,
+   "ref_c_mean": 0.661,
+   "ref_c_ci": [
+    0.437,
+    0.773
+   ],
+   "selection_leakage_delta": -0.004,
+   "selection_leakage_ci": [
+    -0.1223,
+    0.1259
+   ],
+   "preprocessing_leakage_delta": -0.0002,
+   "preprocessing_leakage_ci": [
+    -0.0539,
+    0.0625
+   ]
+  }
+ ],
+ "S5_per_size": [
+  {
+   "size": 150,
+   "events_median": 22,
+   "n_evaluable": 17,
+   "disc_median": 0.625,
+   "slope_unrepaired": 0.22,
+   "pass_unrepaired": null,
+   "pass_affine": null,
+   "fallback": 24
+  },
+  {
+   "size": 200,
+   "events_median": 30,
+   "n_evaluable": 28,
+   "disc_median": 0.66,
+   "slope_unrepaired": 0.681,
+   "pass_unrepaired": 0.0,
+   "pass_affine": null,
+   "fallback": 39
+  },
+  {
+   "size": 300,
+   "events_median": 46,
+   "n_evaluable": 99,
+   "disc_median": 0.692,
+   "slope_unrepaired": 0.898,
+   "pass_unrepaired": 0.020202020202020204,
+   "pass_affine": 0.0,
+   "fallback": 18
+  },
+  {
+   "size": 500,
+   "events_median": 75,
+   "n_evaluable": 100,
+   "disc_median": 0.714,
+   "slope_unrepaired": 1.087,
+   "pass_unrepaired": 0.08,
+   "pass_affine": 0.16,
+   "fallback": 0
+  },
+  {
+   "size": 800,
+   "events_median": 118,
+   "n_evaluable": 100,
+   "disc_median": 0.71,
+   "slope_unrepaired": 1.089,
+   "pass_unrepaired": 0.44,
+   "pass_affine": 0.67,
+   "fallback": 0
+  },
+  {
+   "size": 1129,
+   "events_median": 168,
+   "n_evaluable": 100,
+   "disc_median": 0.715,
+   "slope_unrepaired": 1.129,
+   "pass_unrepaired": 0.81,
+   "pass_affine": 0.99,
+   "fallback": 0
+  }
+ ],
+ "meta": {
+  "generated": "2026-12-16T07:47:53"
+ }
+}

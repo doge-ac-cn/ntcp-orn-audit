@@ -1,0 +1,1248 @@
+{
+ "meta": {
+  "timestamp": "2026-12-15T05:24:55",
+  "B": 300,
+  "boot": 2000,
+  "subsets": 2000,
+  "split_seeds": "90000+b",
+  "subset_seeds": "200000+m",
+  "boot_seed": 300000,
+  "horizons": [
+   24.0,
+   60.0
+  ],
+  "pooling": "linear mean of S over splits in which the patient was held out; logit-mean as sensitivity"
+ },
+ "results": {
+  "fixed_penalty": {
+   "B": 300,
+   "n": 1129,
+   "n_valid_splits": 300,
+   "n_errored_splits": 0,
+   "holdout_events60_per_split": [
+    42,
+    50,
+    55
+   ],
+   "holdout_size": [
+    338,
+    338,
+    338
+   ],
+   "never_held_out_patients": 0,
+   "holdout_count_per_patient": [
+    59.0,
+    90.0,
+    116.0
+   ],
+   "per_split_holdout": {
+    "unrepaired_slope24": {
+     "n_valid": 300,
+     "mean": 0.6375467842740838,
+     "median": 0.6026612854037172,
+     "range_2.5_97.5": [
+      0.31274701637201446,
+      1.0854037383544606
+     ],
+     "min": 0.22753674507726673,
+     "max": 1.458093080075643,
+     "in_band_share": 0.51,
+     "range_inside_band": false,
+     "ici_mean": 0.03510362214075789
+    },
+    "affine_slope24": {
+     "n_valid": 300,
+     "mean": 1.2948749046889356,
+     "median": 1.1472197573358742,
+     "range_2.5_97.5": [
+      0.4865157633150654,
+      2.8851401231655904
+     ],
+     "min": 0.3240414382450153,
+     "max": 4.414100439320629,
+     "in_band_share": 0.6666666666666666,
+     "range_inside_band": false,
+     "ici_mean": 0.03439376051759195
+    },
+    "spline_slope24": {
+     "n_valid": 300,
+     "mean": 0.9674633404727961,
+     "median": 0.9004623005308566,
+     "range_2.5_97.5": [
+      0.21602286393111605,
+      2.030841484423791
+     ],
+     "min": 0.10796532470860407,
+     "max": 2.6536676033538296,
+     "in_band_share": 0.6933333333333334,
+     "range_inside_band": false,
+     "ici_mean": 0.03352127204575283
+    },
+    "unrepaired_slope60": {
+     "n_valid": 300,
+     "mean": 0.6373685173975999,
+     "median": 0.6280643381957188,
+     "range_2.5_97.5": [
+      0.28906241608320443,
+      1.0667251685832921
+     ],
+     "min": 0.23190186118713854,
+     "max": 1.2040712149392443,
+     "in_band_share": 0.5366666666666666,
+     "range_inside_band": false,
+     "ici_mean": 0.04664839631793219
+    },
+    "affine_slope60": {
+     "n_valid": 300,
+     "mean": 1.2713280150919746,
+     "median": 1.210566734941666,
+     "range_2.5_97.5": [
+      0.45484734639154517,
+      2.527010107019224
+     ],
+     "min": 0.3446946688166885,
+     "max": 3.2663172266690252,
+     "in_band_share": 0.6566666666666666,
+     "range_inside_band": false,
+     "ici_mean": 0.04558991445254833
+    },
+    "spline_slope60": {
+     "n_valid": 300,
+     "mean": 1.01580128233736,
+     "median": 0.9958510067752184,
+     "range_2.5_97.5": [
+      0.25112139390407173,
+      2.000244680971871
+     ],
+     "min": 0.097625480867043,
+     "max": 2.294992890973411,
+     "in_band_share": 0.77,
+     "range_inside_band": false,
+     "ici_mean": 0.043481146864583646
+    }
+   },
+   "pooled_n_valid": 1129,
+   "ensemble_pooled": {
+    "unrepaired_slope24": 0.7413350824129856,
+    "unrepaired_citl24": -0.4256052834119503,
+    "unrepaired_ici24": 0.017513416659539257,
+    "affine_slope24": 1.3421638514572547,
+    "affine_citl24": 0.657062582796689,
+    "affine_ici24": 0.022165103170085854,
+    "spline_slope24": 1.152862995257185,
+    "spline_citl24": 0.27519474136500094,
+    "spline_ici24": 0.016985094045555024,
+    "unrepaired_slope60": 0.7486829205714892,
+    "unrepaired_citl60": -0.23907697797841554,
+    "unrepaired_ici60": 0.025629488410856813,
+    "affine_slope60": 1.3551169183165592,
+    "affine_citl60": 0.4798605329647644,
+    "affine_ici60": 0.03331930708490857,
+    "spline_slope60": 1.1907165364601635,
+    "spline_citl60": 0.2433466989556301,
+    "spline_ici60": 0.023818332337335917
+   },
+   "ensemble_pooled_logit": {
+    "unrepaired_slope24": 0.7099624650815148,
+    "unrepaired_citl24": -0.4535496108224576,
+    "unrepaired_ici24": 0.018372665657876146,
+    "affine_slope24": 1.3230287239023912,
+    "affine_citl24": 0.6483367519524661,
+    "affine_ici24": 0.02193345698298958,
+    "spline_slope24": 1.0374698187701423,
+    "spline_citl24": 0.10660339287908159,
+    "spline_ici24": 0.01596078925014331,
+    "unrepaired_slope60": 0.7015908840130815,
+    "unrepaired_citl60": -0.28196612729425363,
+    "unrepaired_ici60": 0.029505071283559798,
+    "affine_slope60": 1.303087789688728,
+    "affine_citl60": 0.4310325017563617,
+    "affine_ici60": 0.033388502558434376,
+    "spline_slope60": 1.0999558700771548,
+    "spline_citl60": 0.15780986768431374,
+    "spline_ici60": 0.01835618494529607
+   },
+   "single_draw": {
+    "unrepaired_slope24": {
+     "n_draws": 200,
+     "median": 0.6041103362538769,
+     "mean": 0.5994791645140597,
+     "range_2.5_97.5": [
+      0.49137821262121245,
+      0.690077870677999
+     ],
+     "min": 0.4363972004989712,
+     "max": 0.749495522063201,
+     "in_band_share": 0.535,
+     "range_inside_band": false
+    },
+    "unrepaired_slope60": {
+     "n_draws": 200,
+     "median": 0.6012533401144784,
+     "mean": 0.6050327855461355,
+     "range_2.5_97.5": [
+      0.5167464454082056,
+      0.6907475543764833
+     ],
+     "min": 0.4789997681801906,
+     "max": 0.7077409077390995,
+     "in_band_share": 0.5,
+     "range_inside_band": false
+    },
+    "affine_slope24": {
+     "n_draws": 200,
+     "median": 1.09439692485905,
+     "mean": 1.0856451096206683,
+     "range_2.5_97.5": [
+      0.8667154339531328,
+      1.2769492840405432
+     ],
+     "min": 0.7605606315325754,
+     "max": 1.4041653868606003,
+     "in_band_share": 1.0,
+     "range_inside_band": true
+    },
+    "affine_slope60": {
+     "n_draws": 200,
+     "median": 1.09355259565329,
+     "mean": 1.099829228959683,
+     "range_2.5_97.5": [
+      0.9047122889283558,
+      1.2901082870531646
+     ],
+     "min": 0.8110461308722055,
+     "max": 1.3633101471919513,
+     "in_band_share": 1.0,
+     "range_inside_band": true
+    },
+    "spline_slope24": {
+     "n_draws": 200,
+     "median": 0.8641268020082492,
+     "mean": 0.852830302432213,
+     "range_2.5_97.5": [
+      0.5806151919400317,
+      1.0650215788883257
+     ],
+     "min": 0.5402025533403447,
+     "max": 1.1056516680766624,
+     "in_band_share": 0.96,
+     "range_inside_band": false
+    },
+    "spline_slope60": {
+     "n_draws": 200,
+     "median": 0.906862793367281,
+     "mean": 0.9038929664961515,
+     "range_2.5_97.5": [
+      0.6713995176594634,
+      1.0724510130251397
+     ],
+     "min": 0.5501657925143653,
+     "max": 1.157430848672874,
+     "in_band_share": 0.995,
+     "range_inside_band": true
+    }
+   },
+   "single_draw_bootstrap": {
+    "unrepaired_slope24": {
+     "ci95": [
+      0.29569529438962416,
+      0.786718331787908
+     ],
+     "width": 0.4910230373982838,
+     "n_boot_ok": 2000,
+     "n_valid_splits": 300,
+     "inside_band": false,
+     "judged_object": "single-draw pooled (one held-out prediction per patient)",
+     "ici_median": 0.025720946550312793
+    },
+    "affine_slope24": {
+     "ci95": [
+      0.48996479546058924,
+      1.4042398030461656
+     ],
+     "width": 0.9142750075855763,
+     "n_boot_ok": 2000,
+     "n_valid_splits": 300,
+     "inside_band": false,
+     "judged_object": "single-draw pooled (one held-out prediction per patient)",
+     "ici_median": 0.022385615072459716
+    },
+    "spline_slope24": {
+     "ci95": [
+      0.2124583631975394,
+      1.0462172199894282
+     ],
+     "width": 0.8337588567918888,
+     "n_boot_ok": 2000,
+     "n_valid_splits": 300,
+     "inside_band": false,
+     "judged_object": "single-draw pooled (one held-out prediction per patient)",
+     "ici_median": 0.018047573431304316
+    },
+    "unrepaired_slope60": {
+     "ci95": [
+      0.4226289423826001,
+      0.7955643172007223
+     ],
+     "width": 0.37293537481812217,
+     "n_boot_ok": 2000,
+     "n_valid_splits": 300,
+     "inside_band": false,
+     "judged_object": "single-draw pooled (one held-out prediction per patient)",
+     "ici_median": 0.03596478733608889
+    },
+    "affine_slope60": {
+     "ci95": [
+      0.7664246823607113,
+      1.476614699152573
+     ],
+     "width": 0.7101900167918618,
+     "n_boot_ok": 2000,
+     "n_valid_splits": 300,
+     "inside_band": true,
+     "judged_object": "single-draw pooled (one held-out prediction per patient)",
+     "ici_median": 0.03135768820862549
+    },
+    "spline_slope60": {
+     "ci95": [
+      0.7241806806662958,
+      1.2655577571922094
+     ],
+     "width": 0.5413770765259136,
+     "n_boot_ok": 2000,
+     "n_valid_splits": 300,
+     "inside_band": true,
+     "judged_object": "single-draw pooled (one held-out prediction per patient)",
+     "ici_median": 0.02008915863809683
+    }
+   },
+   "single_draw_ref_n_valid": 1129,
+   "single_draw_ref_slope": {
+    "unrepaired_slope24": 0.5200580659571189,
+    "unrepaired_slope60": 0.5885399128497202,
+    "affine_slope24": 0.895471664957762,
+    "affine_slope60": 1.0786470602466542,
+    "spline_slope24": 0.5430908077579705,
+    "spline_slope60": 0.9761940716243638
+   },
+   "ensemble_pooled_bootstrap": {
+    "unrepaired_slope24": {
+     "ci95": [
+      0.5505687049492006,
+      0.9664873178792341
+     ],
+     "width": 0.4159186129300335,
+     "n_boot_ok": 2000,
+     "inside_band": false,
+     "ici_median": 0.022503930866904387,
+     "judged_object": "ensemble (per-patient mean over repeats) -- descriptive only"
+    },
+    "affine_slope24": {
+     "ci95": [
+      0.9860216835919307,
+      1.7395856617784424
+     ],
+     "width": 0.7535639781865118,
+     "n_boot_ok": 2000,
+     "inside_band": false,
+     "ici_median": 0.02618544147208985,
+     "judged_object": "ensemble (per-patient mean over repeats) -- descriptive only"
+    },
+    "spline_slope24": {
+     "ci95": [
+      0.8489167780641308,
+      1.5166854335721203
+     ],
+     "width": 0.6677686555079895,
+     "n_boot_ok": 2000,
+     "inside_band": false,
+     "ici_median": 0.02341618021783222,
+     "judged_object": "ensemble (per-patient mean over repeats) -- descriptive only"
+    },
+    "unrepaired_slope60": {
+     "ci95": [
+      0.5797131629072362,
+      0.9509418066512502
+     ],
+     "width": 0.371228643744014,
+     "n_boot_ok": 2000,
+     "inside_band": false,
+     "ici_median": 0.03295763483971732,
+     "judged_object": "ensemble (per-patient mean over repeats) -- descriptive only"
+    },
+    "affine_slope60": {
+     "ci95": [
+      1.017470223161193,
+      1.7673251358745348
+     ],
+     "width": 0.7498549127133418,
+     "n_boot_ok": 2000,
+     "inside_band": false,
+     "ici_median": 0.039166393423652496,
+     "judged_object": "ensemble (per-patient mean over repeats) -- descriptive only"
+    },
+    "spline_slope60": {
+     "ci95": [
+      0.9223858056508534,
+      1.4889928853436871
+     ],
+     "width": 0.5666070796928337,
+     "n_boot_ok": 2000,
+     "inside_band": true,
+     "ici_median": 0.0328542811761107,
+     "judged_object": "ensemble (per-patient mean over repeats) -- descriptive only"
+    }
+   },
+   "subset_judging_of_pooled": {
+    "unrepaired_slope24": {
+     "n_subsets": 2000,
+     "median": 0.55372928592779,
+     "range_2.5_97.5": [
+      0.231962615209787,
+      0.9564249860900375
+     ],
+     "in_band_share": 0.4135,
+     "range_inside_band": false,
+     "events60_in_subset": [
+      42,
+      50,
+      56
+     ]
+    },
+    "affine_slope24": {
+     "n_subsets": 2000,
+     "median": 0.9689601457551453,
+     "range_2.5_97.5": [
+      0.3664241502122602,
+      1.7374348383028957
+     ],
+     "in_band_share": 0.726,
+     "range_inside_band": false,
+     "events60_in_subset": [
+      42,
+      50,
+      56
+     ]
+    },
+    "spline_slope24": {
+     "n_subsets": 2000,
+     "median": 0.637088302300332,
+     "range_2.5_97.5": [
+      0.129892186476387,
+      1.3186386562551295
+     ],
+     "in_band_share": 0.5245,
+     "range_inside_band": false,
+     "events60_in_subset": [
+      42,
+      50,
+      56
+     ]
+    },
+    "unrepaired_slope60": {
+     "n_subsets": 2000,
+     "median": 0.594871998630077,
+     "range_2.5_97.5": [
+      0.3441965326015727,
+      0.9124725495329638
+     ],
+     "in_band_share": 0.488,
+     "range_inside_band": false,
+     "events60_in_subset": [
+      42,
+      50,
+      56
+     ]
+    },
+    "affine_slope60": {
+     "n_subsets": 2000,
+     "median": 1.0930168476141624,
+     "range_2.5_97.5": [
+      0.6254509377433514,
+      1.6883454282448915
+     ],
+     "in_band_share": 0.891,
+     "range_inside_band": false,
+     "events60_in_subset": [
+      42,
+      50,
+      56
+     ]
+    },
+    "spline_slope60": {
+     "n_subsets": 2000,
+     "median": 0.9898456708988751,
+     "range_2.5_97.5": [
+      0.6039910857251296,
+      1.443863034996794
+     ],
+     "in_band_share": 0.9615,
+     "range_inside_band": true,
+     "events60_in_subset": [
+      42,
+      50,
+      56
+     ]
+    }
+   },
+   "ensemble_subsets_sensitivity": {
+    "unrepaired_slope24": {
+     "n_subsets": 2000,
+     "median": 0.7535473203025741,
+     "range_2.5_97.5": [
+      0.46406625221070624,
+      1.1020432570921725
+     ],
+     "in_band_share": 0.83,
+     "range_inside_band": false,
+     "events60_in_subset": [
+      42,
+      50,
+      56
+     ]
+    },
+    "affine_slope24": {
+     "n_subsets": 2000,
+     "median": 1.3678790301758745,
+     "range_2.5_97.5": [
+      0.8221281941939848,
+      2.0235996719968923
+     ],
+     "in_band_share": 0.665,
+     "range_inside_band": false,
+     "events60_in_subset": [
+      42,
+      50,
+      56
+     ]
+    },
+    "spline_slope24": {
+     "n_subsets": 2000,
+     "median": 1.172642568583,
+     "range_2.5_97.5": [
+      0.7038793725708286,
+      1.7062267713932016
+     ],
+     "in_band_share": 0.876,
+     "range_inside_band": false,
+     "events60_in_subset": [
+      42,
+      50,
+      56
+     ]
+    },
+    "unrepaired_slope60": {
+     "n_subsets": 2000,
+     "median": 0.7543491074985731,
+     "range_2.5_97.5": [
+      0.4870027669323412,
+      1.0871535811453972
+     ],
+     "in_band_share": 0.86,
+     "range_inside_band": false,
+     "events60_in_subset": [
+      42,
+      50,
+      56
+     ]
+    },
+    "affine_slope60": {
+     "n_subsets": 2000,
+     "median": 1.361397972953871,
+     "range_2.5_97.5": [
+      0.8711248609150573,
+      1.9951337267522404
+     ],
+     "in_band_share": 0.663,
+     "range_inside_band": false,
+     "events60_in_subset": [
+      42,
+      50,
+      56
+     ]
+    },
+    "spline_slope60": {
+     "n_subsets": 2000,
+     "median": 1.2004298344157698,
+     "range_2.5_97.5": [
+      0.8023123033731426,
+      1.6796392349827913
+     ],
+     "in_band_share": 0.8935,
+     "range_inside_band": false,
+     "events60_in_subset": [
+      42,
+      50,
+      56
+     ]
+    }
+   },
+   "ensemble_diagnostic": {
+    "unrepaired_24": {
+     "single_within_patient_sd_median": 0.019900878607417734,
+     "single_across_patient_sd_mean": 0.11046927297606449,
+     "pooled_across_patient_sd": 0.10256405096815538,
+     "ensemble_slope_minus_mean_single_slope": 0.10378829813890178,
+     "ensemble_slope_minus_median_single_slope": 0.1386737970092684,
+     "single_draw_pooled_median": 0.6041103362538769
+    },
+    "affine_24": {
+     "single_within_patient_sd_median": 0.014980707361975643,
+     "single_across_patient_sd_mean": 0.06404811733036869,
+     "pooled_across_patient_sd": 0.05947532357822482,
+     "ensemble_slope_minus_mean_single_slope": 0.04728894676831907,
+     "ensemble_slope_minus_median_single_slope": 0.19494409412138047,
+     "single_draw_pooled_median": 1.09439692485905
+    },
+    "spline_24": {
+     "single_within_patient_sd_median": 0.021631395522784112,
+     "single_across_patient_sd_mean": 0.07448109043537868,
+     "pooled_across_patient_sd": 0.06803496332731283,
+     "ensemble_slope_minus_mean_single_slope": 0.1853996547843888,
+     "ensemble_slope_minus_median_single_slope": 0.2524006947263283,
+     "single_draw_pooled_median": 0.8641268020082492
+    },
+    "unrepaired_60": {
+     "single_within_patient_sd_median": 0.03231975033496112,
+     "single_across_patient_sd_mean": 0.15851897312367394,
+     "pooled_across_patient_sd": 0.1484974716549738,
+     "ensemble_slope_minus_mean_single_slope": 0.1113144031738893,
+     "ensemble_slope_minus_median_single_slope": 0.12061858237577039,
+     "single_draw_pooled_median": 0.6012533401144784
+    },
+    "affine_60": {
+     "single_within_patient_sd_median": 0.023733192445044068,
+     "single_across_patient_sd_mean": 0.09928770536104047,
+     "pooled_across_patient_sd": 0.09294494926642922,
+     "ensemble_slope_minus_mean_single_slope": 0.08378890322458465,
+     "ensemble_slope_minus_median_single_slope": 0.14455018337489323,
+     "single_draw_pooled_median": 1.09355259565329
+    },
+    "spline_60": {
+     "single_within_patient_sd_median": 0.03188879174652883,
+     "single_across_patient_sd_mean": 0.11325719814855631,
+     "pooled_across_patient_sd": 0.1045202872763888,
+     "ensemble_slope_minus_mean_single_slope": 0.17491525412280362,
+     "ensemble_slope_minus_median_single_slope": 0.19486552968494508,
+     "single_draw_pooled_median": 0.906862793367281
+    }
+   },
+   "errors": []
+  },
+  "reference": {
+   "B": 300,
+   "n": 1129,
+   "n_valid_splits": 300,
+   "n_errored_splits": 0,
+   "holdout_events60_per_split": [
+    42,
+    50,
+    55
+   ],
+   "holdout_size": [
+    338,
+    338,
+    338
+   ],
+   "never_held_out_patients": 0,
+   "holdout_count_per_patient": [
+    59.0,
+    90.0,
+    116.0
+   ],
+   "per_split_holdout": {
+    "unrepaired_slope24": {
+     "n_valid": 300,
+     "mean": 1.2583821413877299,
+     "median": 1.200319312206487,
+     "range_2.5_97.5": [
+      0.6253962392053752,
+      2.22451305713395
+     ],
+     "min": 0.3860256264086221,
+     "max": 2.73397134510192,
+     "in_band_share": 0.7333333333333333,
+     "range_inside_band": false,
+     "ici_mean": 0.034408135435115776
+    },
+    "affine_slope24": {
+     "n_valid": 300,
+     "mean": 1.1578708256454366,
+     "median": 1.0573988030981083,
+     "range_2.5_97.5": [
+      0.5415550684554647,
+      2.1209105045829793
+     ],
+     "min": 0.30511501588105466,
+     "max": 4.570077619491903,
+     "in_band_share": 0.7333333333333333,
+     "range_inside_band": false,
+     "ici_mean": 0.03381855022765533
+    },
+    "spline_slope24": {
+     "n_valid": 300,
+     "mean": 0.948002788482759,
+     "median": 0.8872483379459593,
+     "range_2.5_97.5": [
+      0.3138537248388962,
+      1.977129718588059
+     ],
+     "min": 0.15613604597711192,
+     "max": 3.546120865509121,
+     "in_band_share": 0.7133333333333334,
+     "range_inside_band": false,
+     "ici_mean": 0.03223261623600566
+    },
+    "unrepaired_slope60": {
+     "n_valid": 300,
+     "mean": 1.2562565327649176,
+     "median": 1.2169433663250415,
+     "range_2.5_97.5": [
+      0.5620398038528861,
+      2.194885588164099
+     ],
+     "min": 0.37928230704148985,
+     "max": 2.7273935764999013,
+     "in_band_share": 0.6866666666666666,
+     "range_inside_band": false,
+     "ici_mean": 0.047746149246046934
+    },
+    "affine_slope60": {
+     "n_valid": 300,
+     "mean": 1.1248787984960005,
+     "median": 1.0577238410979888,
+     "range_2.5_97.5": [
+      0.48601867075248745,
+      2.215474886403584
+     ],
+     "min": 0.3233582653533349,
+     "max": 3.047647482269261,
+     "in_band_share": 0.7366666666666667,
+     "range_inside_band": false,
+     "ici_mean": 0.04429460524777606
+    },
+    "spline_slope60": {
+     "n_valid": 300,
+     "mean": 0.9557316079148541,
+     "median": 0.9108624166404871,
+     "range_2.5_97.5": [
+      0.3118689821818413,
+      1.7329331578344966
+     ],
+     "min": 0.13955192742074538,
+     "max": 2.0672491072844674,
+     "in_band_share": 0.7233333333333334,
+     "range_inside_band": false,
+     "ici_mean": 0.04140369050587167
+    }
+   },
+   "pooled_n_valid": 1129,
+   "ensemble_pooled": {
+    "unrepaired_slope24": 1.274151570364962,
+    "unrepaired_citl24": 0.5939030575048431,
+    "unrepaired_ici24": 0.02193112567856977,
+    "affine_slope24": 1.1341728768096038,
+    "affine_citl24": 0.25098348654905606,
+    "affine_ici24": 0.016505547027403124,
+    "spline_slope24": 1.0530897967163906,
+    "spline_citl24": 0.09573556516230791,
+    "spline_ici24": 0.010331946564382148,
+    "unrepaired_slope60": 1.2636968370215587,
+    "unrepaired_citl60": 0.47210866844578686,
+    "unrepaired_ici60": 0.034928280848096654,
+    "affine_slope60": 1.1179757382730438,
+    "affine_citl60": 0.15301278110542332,
+    "affine_ici60": 0.02433094691600606,
+    "spline_slope60": 1.0511586861816267,
+    "spline_citl60": 0.05806031493755469,
+    "spline_ici60": 0.01306822093074704
+   },
+   "ensemble_pooled_logit": {
+    "unrepaired_slope24": 1.2605656507276108,
+    "unrepaired_citl24": 0.5922151401138599,
+    "unrepaired_ici24": 0.023130246231679658,
+    "affine_slope24": 1.1136714674633426,
+    "affine_citl24": 0.2401406113882289,
+    "affine_ici24": 0.01801756818898416,
+    "spline_slope24": 0.9359142376845481,
+    "spline_citl24": -0.049740432206827494,
+    "spline_ici24": 0.00897314955598859,
+    "unrepaired_slope60": 1.2335193280146122,
+    "unrepaired_citl60": 0.4485147339644585,
+    "unrepaired_ici60": 0.03638880944174311,
+    "affine_slope60": 1.0814061088776405,
+    "affine_citl60": 0.12402084519227784,
+    "affine_ici60": 0.02614406993447046,
+    "spline_slope60": 0.9563916055812173,
+    "spline_citl60": -0.026812205900511595,
+    "spline_ici60": 0.018328641867571452
+   },
+   "single_draw": {
+    "unrepaired_slope24": {
+     "n_draws": 200,
+     "median": 1.1275240651879428,
+     "mean": 1.1199944585512542,
+     "range_2.5_97.5": [
+      0.8691991334439267,
+      1.2515067113600438
+     ],
+     "min": 0.8293142296837641,
+     "max": 1.301131491050864,
+     "in_band_share": 1.0,
+     "range_inside_band": true
+    },
+    "unrepaired_slope60": {
+     "n_draws": 200,
+     "median": 1.119006169127227,
+     "mean": 1.1143732821593255,
+     "range_2.5_97.5": [
+      0.9614449587586638,
+      1.256924039747569
+     ],
+     "min": 0.9256396360014431,
+     "max": 1.2894625762883682,
+     "in_band_share": 1.0,
+     "range_inside_band": true
+    },
+    "affine_slope24": {
+     "n_draws": 200,
+     "median": 0.9864085629897078,
+     "mean": 0.9786601841518063,
+     "range_2.5_97.5": [
+      0.7930254812316454,
+      1.104249197879523
+     ],
+     "min": 0.7607668416707993,
+     "max": 1.1266768145902173,
+     "in_band_share": 1.0,
+     "range_inside_band": true
+    },
+    "affine_slope60": {
+     "n_draws": 200,
+     "median": 0.9765711915661968,
+     "mean": 0.9725658027301612,
+     "range_2.5_97.5": [
+      0.8421700473565593,
+      1.1017642857863945
+     ],
+     "min": 0.7840395687048549,
+     "max": 1.1368080858170821,
+     "in_band_share": 1.0,
+     "range_inside_band": true
+    },
+    "spline_slope24": {
+     "n_draws": 200,
+     "median": 0.7870766011973364,
+     "mean": 0.7787950356665206,
+     "range_2.5_97.5": [
+      0.5600994731071586,
+      0.9539512184745883
+     ],
+     "min": 0.46345659076318485,
+     "max": 0.9883883963124444,
+     "in_band_share": 0.945,
+     "range_inside_band": false
+    },
+    "spline_slope60": {
+     "n_draws": 200,
+     "median": 0.858350217153186,
+     "mean": 0.8485074065783741,
+     "range_2.5_97.5": [
+      0.6850561146603308,
+      0.9868515364602047
+     ],
+     "min": 0.6366670289679792,
+     "max": 1.0277176411440303,
+     "in_band_share": 1.0,
+     "range_inside_band": true
+    }
+   },
+   "single_draw_bootstrap": {
+    "unrepaired_slope24": {
+     "ci95": [
+      0.9321005600700139,
+      1.5655725718552673
+     ],
+     "width": 0.6334720117852535,
+     "n_boot_ok": 2000,
+     "n_valid_splits": 300,
+     "inside_band": false,
+     "judged_object": "single-draw pooled (one held-out prediction per patient)",
+     "ici_median": 0.02219692304742556
+    },
+    "affine_slope24": {
+     "ci95": [
+      0.74987115465107,
+      1.302785380343578
+     ],
+     "width": 0.552914225692508,
+     "n_boot_ok": 2000,
+     "n_valid_splits": 300,
+     "inside_band": true,
+     "judged_object": "single-draw pooled (one held-out prediction per patient)",
+     "ici_median": 0.01877436481102148
+    },
+    "spline_slope24": {
+     "ci95": [
+      0.47634815226974514,
+      1.1258685425006576
+     ],
+     "width": 0.6495203902309125,
+     "n_boot_ok": 2000,
+     "n_valid_splits": 300,
+     "inside_band": false,
+     "judged_object": "single-draw pooled (one held-out prediction per patient)",
+     "ici_median": 0.015702028732480375
+    },
+    "unrepaired_slope60": {
+     "ci95": [
+      0.9173859653913014,
+      1.5040539789510257
+     ],
+     "width": 0.5866680135597243,
+     "n_boot_ok": 2000,
+     "n_valid_splits": 300,
+     "inside_band": false,
+     "judged_object": "single-draw pooled (one held-out prediction per patient)",
+     "ici_median": 0.03187582182297708
+    },
+    "affine_slope60": {
+     "ci95": [
+      0.7786191858967096,
+      1.2917300240615146
+     ],
+     "width": 0.513110838164805,
+     "n_boot_ok": 2000,
+     "n_valid_splits": 300,
+     "inside_band": true,
+     "judged_object": "single-draw pooled (one held-out prediction per patient)",
+     "ici_median": 0.02612267027949289
+    },
+    "spline_slope60": {
+     "ci95": [
+      0.6860159005339826,
+      1.1106150282802043
+     ],
+     "width": 0.42459912774622166,
+     "n_boot_ok": 2000,
+     "n_valid_splits": 300,
+     "inside_band": true,
+     "judged_object": "single-draw pooled (one held-out prediction per patient)",
+     "ici_median": 0.022122311633772367
+    }
+   },
+   "single_draw_ref_n_valid": 1129,
+   "single_draw_ref_slope": {
+    "unrepaired_slope24": 1.2128344092896384,
+    "unrepaired_slope60": 1.1878177513741828,
+    "affine_slope24": 1.0063631209062671,
+    "affine_slope60": 1.0081728787074555,
+    "spline_slope24": 0.7868138137488383,
+    "spline_slope60": 0.8779419903914736
+   },
+   "ensemble_pooled_bootstrap": {
+    "unrepaired_slope24": {
+     "ci95": [
+      0.9810887815089561,
+      1.62010709969191
+     ],
+     "width": 0.639018318182954,
+     "n_boot_ok": 2000,
+     "inside_band": false,
+     "ici_median": 0.025598297539185036,
+     "judged_object": "ensemble (per-patient mean over repeats) -- descriptive only"
+    },
+    "affine_slope24": {
+     "ci95": [
+      0.8625576433805806,
+      1.4283941819370112
+     ],
+     "width": 0.5658365385564306,
+     "n_boot_ok": 2000,
+     "inside_band": true,
+     "ici_median": 0.02189802116500114,
+     "judged_object": "ensemble (per-patient mean over repeats) -- descriptive only"
+    },
+    "spline_slope24": {
+     "ci95": [
+      0.793040742489042,
+      1.3698430517279803
+     ],
+     "width": 0.5768023092389383,
+     "n_boot_ok": 2000,
+     "inside_band": true,
+     "ici_median": 0.018703532756538035,
+     "judged_object": "ensemble (per-patient mean over repeats) -- descriptive only"
+    },
+    "unrepaired_slope60": {
+     "ci95": [
+      0.9874212433990013,
+      1.584195987107799
+     ],
+     "width": 0.5967747437087978,
+     "n_boot_ok": 2000,
+     "inside_band": false,
+     "ici_median": 0.039280956383176496,
+     "judged_object": "ensemble (per-patient mean over repeats) -- descriptive only"
+    },
+    "affine_slope60": {
+     "ci95": [
+      0.8838377511299517,
+      1.4181116255491257
+     ],
+     "width": 0.5342738744191741,
+     "n_boot_ok": 2000,
+     "inside_band": true,
+     "ici_median": 0.030594370242035478,
+     "judged_object": "ensemble (per-patient mean over repeats) -- descriptive only"
+    },
+    "spline_slope60": {
+     "ci95": [
+      0.8327121452707303,
+      1.3092435027148128
+     ],
+     "width": 0.4765313574440825,
+     "n_boot_ok": 2000,
+     "inside_band": true,
+     "ici_median": 0.023548649431071392,
+     "judged_object": "ensemble (per-patient mean over repeats) -- descriptive only"
+    }
+   },
+   "subset_judging_of_pooled": {
+    "unrepaired_slope24": {
+     "n_subsets": 2000,
+     "median": 1.2366260463902345,
+     "range_2.5_97.5": [
+      0.7964113575160204,
+      1.7481322507870911
+     ],
+     "in_band_share": 0.848,
+     "range_inside_band": false,
+     "events60_in_subset": [
+      42,
+      50,
+      56
+     ]
+    },
+    "affine_slope24": {
+     "n_subsets": 2000,
+     "median": 1.0261721741044525,
+     "range_2.5_97.5": [
+      0.6431489185901007,
+      1.4854013751885196
+     ],
+     "in_band_share": 0.9635,
+     "range_inside_band": true,
+     "events60_in_subset": [
+      42,
+      50,
+      56
+     ]
+    },
+    "spline_slope24": {
+     "n_subsets": 2000,
+     "median": 0.8152364596599324,
+     "range_2.5_97.5": [
+      0.3594109250014201,
+      1.323417730328206
+     ],
+     "in_band_share": 0.7845,
+     "range_inside_band": false,
+     "events60_in_subset": [
+      42,
+      50,
+      56
+     ]
+    },
+    "unrepaired_slope60": {
+     "n_subsets": 2000,
+     "median": 1.1998675491331112,
+     "range_2.5_97.5": [
+      0.7924631697746435,
+      1.697057389600712
+     ],
+     "in_band_share": 0.8865,
+     "range_inside_band": false,
+     "events60_in_subset": [
+      42,
+      50,
+      56
+     ]
+    },
+    "affine_slope60": {
+     "n_subsets": 2000,
+     "median": 1.0186670322552374,
+     "range_2.5_97.5": [
+      0.6636585634047484,
+      1.4772103503636673
+     ],
+     "in_band_share": 0.971,
+     "range_inside_band": true,
+     "events60_in_subset": [
+      42,
+      50,
+      56
+     ]
+    },
+    "spline_slope60": {
+     "n_subsets": 2000,
+     "median": 0.8879617794587298,
+     "range_2.5_97.5": [
+      0.5928432541564328,
+      1.2520424742296736
+     ],
+     "in_band_share": 0.969,
+     "range_inside_band": false,
+     "events60_in_subset": [
+      42,
+      50,
+      56
+     ]
+    }
+   },
+   "ensemble_subsets_sensitivity": {
+    "unrepaired_slope24": {
+     "n_subsets": 2000,
+     "median": 1.2959097845996177,
+     "range_2.5_97.5": [
+      0.8415551723412019,
+      1.8054520568460546
+     ],
+     "in_band_share": 0.794,
+     "range_inside_band": false,
+     "events60_in_subset": [
+      42,
+      50,
+      56
+     ]
+    },
+    "affine_slope24": {
+     "n_subsets": 2000,
+     "median": 1.1519520642015137,
+     "range_2.5_97.5": [
+      0.7476519723729497,
+      1.6095641460753456
+     ],
+     "in_band_share": 0.9185,
+     "range_inside_band": false,
+     "events60_in_subset": [
+      42,
+      50,
+      56
+     ]
+    },
+    "spline_slope24": {
+     "n_subsets": 2000,
+     "median": 1.0698710797496713,
+     "range_2.5_97.5": [
+      0.6497237716987413,
+      1.5464055508667567
+     ],
+     "in_band_share": 0.9465,
+     "range_inside_band": false,
+     "events60_in_subset": [
+      42,
+      50,
+      56
+     ]
+    },
+    "unrepaired_slope60": {
+     "n_subsets": 2000,
+     "median": 1.2712577187908256,
+     "range_2.5_97.5": [
+      0.8486585176230933,
+      1.7999858136805709
+     ],
+     "in_band_share": 0.8185,
+     "range_inside_band": false,
+     "events60_in_subset": [
+      42,
+      50,
+      56
+     ]
+    },
+    "affine_slope60": {
+     "n_subsets": 2000,
+     "median": 1.1256157192445824,
+     "range_2.5_97.5": [
+      0.7478923773193112,
+      1.589943919898805
+     ],
+     "in_band_share": 0.9505,
+     "range_inside_band": false,
+     "events60_in_subset": [
+      42,
+      50,
+      56
+     ]
+    },
+    "spline_slope60": {
+     "n_subsets": 2000,
+     "median": 1.0578659523405038,
+     "range_2.5_97.5": [
+      0.7189484100721848,
+      1.4539892768536196
+     ],
+     "in_band_share": 0.9805,
+     "range_inside_band": true,
+     "events60_in_subset": [
+      42,
+      50,
+      56
+     ]
+    }
+   },
+   "ensemble_diagnostic": {
+    "unrepaired_24": {
+     "single_within_patient_sd_median": 0.013994438258821115,
+     "single_across_patient_sd_mean": 0.07360411927055546,
+     "pooled_across_patient_sd": 0.07105854698934166,
+     "ensemble_slope_minus_mean_single_slope": 0.015769428977232103,
+     "ensemble_slope_minus_median_single_slope": 0.07383225815847494,
+     "single_draw_pooled_median": 1.1275240651879428
+    },
+    "affine_24": {
+     "single_within_patient_sd_median": 0.015657987276143866,
+     "single_across_patient_sd_mean": 0.08544137438528655,
+     "pooled_across_patient_sd": 0.08240578141723581,
+     "ensemble_slope_minus_mean_single_slope": -0.02369794883583287,
+     "ensemble_slope_minus_median_single_slope": 0.07677407371149547,
+     "single_draw_pooled_median": 0.9864085629897078
+    },
+    "spline_24": {
+     "single_within_patient_sd_median": 0.022297018349659317,
+     "single_across_patient_sd_mean": 0.08746963487067497,
+     "pooled_across_patient_sd": 0.08236734200069128,
+     "ensemble_slope_minus_mean_single_slope": 0.1050870082336316,
+     "ensemble_slope_minus_median_single_slope": 0.16584145877043133,
+     "single_draw_pooled_median": 0.7870766011973364
+    },
+    "unrepaired_60": {
+     "single_within_patient_sd_median": 0.021798096405743005,
+     "single_across_patient_sd_mean": 0.11023011717294816,
+     "pooled_across_patient_sd": 0.10672855605917232,
+     "ensemble_slope_minus_mean_single_slope": 0.007440304256641106,
+     "ensemble_slope_minus_median_single_slope": 0.04675347069651714,
+     "single_draw_pooled_median": 1.119006169127227
+    },
+    "affine_60": {
+     "single_within_patient_sd_median": 0.02463735898248393,
+     "single_across_patient_sd_mean": 0.12828811944583152,
+     "pooled_across_patient_sd": 0.12420666497666671,
+     "ensemble_slope_minus_mean_single_slope": -0.006903060222956725,
+     "ensemble_slope_minus_median_single_slope": 0.06025189717505497,
+     "single_draw_pooled_median": 0.9765711915661968
+    },
+    "spline_60": {
+     "single_within_patient_sd_median": 0.0318802567782703,
+     "single_across_patient_sd_mean": 0.13444267677945587,
+     "pooled_across_patient_sd": 0.12758249601465338,
+     "ensemble_slope_minus_mean_single_slope": 0.09542707826677255,
+     "ensemble_slope_minus_median_single_slope": 0.1402962695411396,
+     "single_draw_pooled_median": 0.858350217153186
+    }
+   },
+   "errors": []
+  }
+ }
+}

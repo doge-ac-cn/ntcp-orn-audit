@@ -1,0 +1,24 @@
+# Runtime environment (exact versions used for the reported results)
+# Verified on Linux x86-64, Python 3.12.9.
+# Note on cross-process reproducibility: same-process, same-seed reruns are bit-identical;
+# across process launches, BLAS/threading domains can perturb fits at up to ~1e-7 relative
+# (observed in the stepwise-selection arm). Reported tables use 3-4 decimals and are unaffected.
+#
+# Install: conda env create -f environment.yml && conda activate ntcp-orn-audit
+name: ntcp-orn-audit
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.9
+  - numpy=2.3.5
+  - pandas=2.3.3
+  - scipy=1.18.1
+  - scikit-learn=1.9.1
+  - lifelines=0.30.3
+  - joblib
+  - openpyxl
+  - matplotlib=3.11.2
+  - pytest=9.2.0
+  - pip
+  - pip:
+      - scikit-survival==0.28.0

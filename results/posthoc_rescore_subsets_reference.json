@@ -1,0 +1,98 @@
+{
+ "meta": {
+  "generated": "2026-12-15T14:44:40",
+  "base": "reference",
+  "n_subsets": 2000,
+  "boot": 2000,
+  "seed_mask": "SUBSET_SEED0 + m (same construction as the released single-draw pooled predictions)",
+  "seed_boot": "BOOT_SEED + 1000000 + m",
+  "rule": "pass = patient-bootstrap slope CI strictly within (0.6,1.5) AND point ICI <= 0.05",
+  "xcheck_subset_point_in_band_share_match": true
+ },
+ "subset_level_30pct_of_reference_draw": {
+  "unrepaired_slope24": {
+   "n": 2000,
+   "n_evaluable": 2000,
+   "n_excluded": 0,
+   "pass_share": 0.0005,
+   "pass_k": 1,
+   "wilson95": [
+    8.826773070546781e-05,
+    0.0028268625032662133
+   ],
+   "median_ci_width": 1.167280340057241,
+   "point_slope_median": 1.2366260463902345,
+   "point_ici_median": 0.026217848737750404
+  },
+  "unrepaired_slope60": {
+   "n": 2000,
+   "n_evaluable": 2000,
+   "n_excluded": 0,
+   "pass_share": 0.004,
+   "pass_k": 8,
+   "wilson95": [
+    0.002028246606965169,
+    0.00787346429603774
+   ],
+   "median_ci_width": 1.0845668857246549,
+   "point_slope_median": 1.1998675491331112,
+   "point_ici_median": 0.03640637712907839
+  },
+  "affine_slope24": {
+   "n": 2000,
+   "n_evaluable": 2000,
+   "n_excluded": 0,
+   "pass_share": 0.004,
+   "pass_k": 8,
+   "wilson95": [
+    0.002028246606965169,
+    0.00787346429603774
+   ],
+   "median_ci_width": 1.0284559366528312,
+   "point_slope_median": 1.0261721741044525,
+   "point_ici_median": 0.02421741944354602
+  },
+  "affine_slope60": {
+   "n": 2000,
+   "n_evaluable": 2000,
+   "n_excluded": 0,
+   "pass_share": 0.0125,
+   "pass_k": 25,
+   "wilson95": [
+    0.008481081388571086,
+    0.018388039710650523
+   ],
+   "median_ci_width": 0.9685817220707127,
+   "point_slope_median": 1.0186670322552374,
+   "point_ici_median": 0.03243787128947713
+  },
+  "spline_slope24": {
+   "n": 2000,
+   "n_evaluable": 2000,
+   "n_excluded": 0,
+   "pass_share": 0.009,
+   "pass_k": 18,
+   "wilson95": [
+    0.005700499728577407,
+    0.01418204070161297
+   ],
+   "median_ci_width": 1.0476698672507174,
+   "point_slope_median": 0.8152364596599324,
+   "point_ici_median": 0.022425830719670692
+  },
+  "spline_slope60": {
+   "n": 2000,
+   "n_evaluable": 2000,
+   "n_excluded": 0,
+   "pass_share": 0.101,
+   "pass_k": 202,
+   "wilson95": [
+    0.08854934092540727,
+    0.11498046280503257
+   ],
+   "median_ci_width": 0.8129808340884086,
+   "point_slope_median": 0.8879617794587298,
+   "point_ici_median": 0.02937336158749295
+  }
+ }
+}

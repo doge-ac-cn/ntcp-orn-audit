@@ -1,0 +1,7 @@
+# raw data files are downloaded from figshare (see data/*/PROVENANCE.md); never commit them
+data/orn_cohort/*.csv
+data/hn_predictor/*.xlsx
+data/hn_predictor/*.zip
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
